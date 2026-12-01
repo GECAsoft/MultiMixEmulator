@@ -6,6 +6,26 @@ Multi Mix Emulator
   <img src="https://i.ibb.co/gbK0M346/1.png" >
 
   <img src="https://i.ibb.co/mrnfWCkR/2.png" >
+
+  <img src="https://i.ibb.co/27hDkj5P/3.png" >
+
+  <img src="https://i.ibb.co/RMKxXkP/4.png" >
+
+  <img src="https://i.ibb.co/fY7xLbkG/5.png" >
+
+  <img src="https://i.ibb.co/4w6PLpy0/6.png" >
+
+  <img src="https://i.ibb.co/7JRnr2m6/7.png" >
+
+  <img src="https://i.ibb.co/Y4hp9bp9/8.png" >
+
+  <img src="https://i.ibb.co/CsmZt1rB/9.png" >
+
+  <img src="https://i.ibb.co/ycgKJg89/10.png" >
+
+  <img src="https://i.ibb.co/C5cwr9zR/11.png" >
+
+
   
   Multi Mix Emu - Alpha Tests (some debug videos)
 
@@ -60,7 +80,7 @@ Multi Mix Emulator
 
 (Version 1.00) (Not Public Yet)
 
-© 2018-2026 GECA soft (8 years of development ...)
+© 2018-2027 GECA soft (9 years of development without IA ;))
 
 A Multi Platform Emulator made in C#/C++.
 
@@ -84,11 +104,11 @@ like an internal Game Music Player (similar to Winamp 2.0 also with Filters and 
 Arcade:
 -------
 
-Arcade Games: C# Core (CPS 1 / CPS 2 / Data East / M72 / M92 / Namco System 1 / NEO GEO / PGM / Taito / Technos / Tehkan and a lot of other Arcade Systems) (70 %)
+Arcade Games: C# Core (CPS 1 / CPS 2 / Data East / Gaelco / M72 / M92 / Namco System 1 / MegaS1 / Sega System 18 / NEO GEO / PGM / Taito / TaitoB / Technos / Tehkan and a lot of other Arcade Systems) (70 %)
 
 Arcade Games: C++ Core --> MAME full implementation core (70 %)
 
-Universal Music Player: Arcade and different File formats (CPS 1 / CPS 2 / Data East / M72 / M92 / Namco System 1 / NEO GEO / PGM / Taito) (60 %)
+Universal Music Player: Arcade and different File formats (CPS 1 / CPS 2 / Data East / Gaelco / M72 / M92 / Namco System 1 / MegaS1 / NEO GEO / PGM / Taito / TaitoB / Tehkan) (60 %)
 
 Mix Features:
 
@@ -105,6 +125,8 @@ Apple I (70 %) (Executing Games: NO)
 Apple II (70 %) (Executing Games: NO)
 
 CHIP-8 (90 %) (Executing Games: YES)
+
+CHIP-16 (40 %) (Executing Games: YES)
 
 Belogic Uzebox (50 %) (Executing Games: NO)
 
@@ -228,8 +250,9 @@ AGI (95 %) (Executing Games: YES)
 
 DOOM (50 %) (Executing Games: NO)
 
-SCUMM (70 %) (Executing Games: NO)
+LibRETRO (70 %) (Executing Games: YES)
 
+SCUMM (70 %) (Executing Games: NO)
 
 
 -----------------------------
