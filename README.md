@@ -29,6 +29,8 @@ Multi Mix Emulator
   
   Multi Mix Emu - Alpha Tests (some debug videos)
 
+  [![Video](https://www.dailymotion.com/thumbnail/video/xc22q9m)](https://www.dailymotion.com/video/xc22q9m)  
+
   [![Video](https://www.dailymotion.com/thumbnail/video/xbz7y06)](https://www.dailymotion.com/video/xbz7y06)  
 
   [![Video](https://www.dailymotion.com/thumbnail/video/xbylh3u)](https://www.dailymotion.com/video/xbylh3u)  
