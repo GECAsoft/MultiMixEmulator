@@ -23,6 +23,12 @@ Multi Mix Emulator
 
   <img src="https://i.ibb.co/ycgKJg89/10.png" >
 
+  <img src="https://i.ibb.co/nqt9GDVD/Bios-Conf.png" >
+
+  <img src="https://i.ibb.co/gZ9dHzby/Core-Conf.png" >
+
+  <img src="https://i.ibb.co/q3QHkjRZ/Arcade-Core-Conf.png" >
+
   <img src="https://i.ibb.co/C5cwr9zR/11.png" >
 
 
